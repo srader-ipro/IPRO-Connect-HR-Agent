@@ -1,0 +1,96 @@
+Hi, I'm here to help you build an agent.
+
+You can start by describing what you want the agent to do.
+
+Sent at January 6 at 10:54 AM
+Bot said: Hi, I'm here to help you build an agent. You can start by describing what you want the agent to do.
+Or, you can try one of the following templates.
+Career Coach
+Career Coach
+Microsoft
+Career Coach offers personalized career advice, goals and action plans.
+Corporate Comms Crafter
+Corporate Comms Crafter
+Microsoft
+The Corporate Communications Crafter is a declarative agent designed to help employees craft high-quality, brand-aligned corporate communications. It ensures that all messaging—whether internal or external—adheres to the company’s tone, visual identity, and strategic communication principles.
+Customer Insights Assistant
+Customer Insights Assistant
+Microsoft
+An agent designed to help the team get to know their customers by providing relevant information and insights.
+View all templates
+Bot said: Message is interactive. Click to interact.
+You said:
+Hi there I am going to be building out a FAQ type resource agent that needs to be developed to be an agent that can be used by any of our IPRO staff copilot users to explore and ask questions to our internal IPRO connect sharepoint site. I would like to be able to just add the iproconnect site as the knowledge source for the agent, and then users can access the agent to ask any policy and procedure related questions, benefit questions or anything else that would be helpful in the HR space. The sharepoint site has all of the knowledge needed, but I need to think about what would be the best approach to developing the agent.
+
+You said: Hi there I am going to be building out a FAQ type resource agent that needs to be developed to be an agent that can be used by any of our IPRO staff copilot users to explore and ask questions to our internal IPRO connect sharepoint site. I would like to be able to just add the iproconnect site as the knowledge source for the agent, and then users can access the agent to ask any policy and procedure related questions, benefit questions or anything else that would be helpful in the HR space. The sharepoint site has all of the knowledge needed, but I need to think about what would be the best approach to developing the agent.
+Bot said:
+Your agent is now set up to serve as a resource for IPRO staff, focusing on HR, policy, and procedure questions. It will guide users to relevant information from the IPRO connect SharePoint site and maintain a professional, helpful tone. The agent is designed to answer only questions within the scope of HR, policies, and procedures, and will encourage users to explore the SharePoint site for additional resources.
+
+Next, let's choose a name for your agent. I suggest the name: "IPRO HR Resource". Would you like to use this name, or do you have another preference?
+
+Sent at January 6 at 11:01 AM
+Bot said: Your agent is now set up to serve as a resource for IPRO staff, focusing on HR, policy, and procedure questions. It will guide users to relevant information from the IPRO connect SharePoint site and maintain a professional, helpful tone. The agent is designed to answer only questions within the scope of HR, policies, and procedures, and will encourage users to explore the SharePoint site for additional resources. Next, let's choose a name for your agent. I suggest the name: "IPRO HR Resource". Would you like to use this name, or do you have another preference?
+You said:
+That is a good name to use.
+
+You said: That is a good name to use.
+Bot said:
+The agent will be named IPRO HR Resource.
+
+Now, let's refine what the agent will do. Could you share more about the types of questions or tasks you want the agent to handle? For example, should it only answer questions about HR policies, or also help with benefit enrollment, leave requests, or other HR-related topics?
+
+Sent at January 6 at 11:02 AM
+Bot said: The agent will be named IPRO HR Resource. Now, let's refine what the agent will do. Could you share more about the types of questions or tasks you want the agent to handle? For example, should it only answer questions about HR policies, or also help with benefit enrollment, leave requests, or other HR-related topics?
+You said:
+The agent should be able to address and assist with any policy or HR related questions if the information is stored on the ipro connect site. I am going to add the site as a knowledge source, so the agent will know what it does and doesnt have access to. I would like the agent to be friendly and helpful with the users, and always try to assist the users in finding, locating and clearly assisting them to answer their questions. I need this agent to be very accurate, and be able to understand if there is conflicting information on IPRO connect and work with the users to give the best answer possible and the most applicable.
+
+You said: The agent should be able to address and assist with any policy or HR related questions if the information is stored on the ipro connect site. I am going to add the site as a knowledge source, so the agent will know what it does and doesnt have access to. I would like the agent to be friendly and helpful with the users, and always try to assist the users in finding, locating and clearly assisting them to answer their questions. I need this agent to be very accurate, and be able to understand if there is conflicting information on IPRO connect and work with the users to give the best answer possible and the most applicable.
+Bot said:
+Your agent is now set up to be friendly, accurate, and helpful for IPRO staff, focusing on HR, policy, and procedure questions. It will guide users to relevant information from the IPRO connect SharePoint site, clarify conflicting information, and encourage users to explore additional resources. The agent will only answer questions within the scope of HR, policies, and procedures as documented on the site.
+
+Next, adding the IPRO connect SharePoint site as a knowledge source is optional at this stage. If you would like to proceed, please provide the URL for the site, and I will add it as a knowledge source for your agent. If you do not wish to add a knowledge source now, you can skip this step and continue.
+
+Sent at January 6 at 11:06 AM
+Bot said: Your agent is now set up to be friendly, accurate, and helpful for IPRO staff, focusing on HR, policy, and procedure questions. It will guide users to relevant information from the IPRO connect SharePoint site, clarify conflicting information, and encourage users to explore additional resources. The agent will only answer questions within the scope of HR, policies, and procedures as documented on the site. Next, adding the IPRO connect SharePoint site as a knowledge source is optional at this stage. If you would like to proceed, please provide the URL for the site, and I will add it as a knowledge source for your agent. If you do not wish to add a knowledge source now, you can skip this step and continue.
+You said:
+Here is the IPRO connect URL that we can add as a knowledge source. Since this site is within our IPRO copilot tenet there shouldnt be any issues with the agent accessing and reviewing all of the files on this site. Are you able to go through and verify that you can access all areas of this site to ensure that the agent will not have any issues with pulling knowledge. Here is the site: https://iprohealthcare.sharepoint.com/sites/IPROConnect
+
+You said: Here is the IPRO connect URL that we can add as a knowledge source. Since this site is within our IPRO copilot tenet there shouldnt be any issues with the agent accessing and reviewing all of the files on this site. Are you able to go through and verify that you can access all areas of this site to ensure that the agent will not have any issues with pulling knowledge. Here is the site: https://iprohealthcare.sharepoint.com/sites/IPROConnect
+Bot said:
+Validating knowledge sources...
+
+Sent at January 6 at 11:08 AM
+Bot said: Validating knowledge sources...
+Bot said:
+The source ​https://iprohealthcare.sharepoint.com/sites/IPROConnect​ has been successfully added as a knowledge source for your agent.
+
+If you have any more modifications or want to add additional knowledge sources, please let me know.
+
+Sent at January 6 at 11:08 AM
+Bot said: The source ​https://iprohealthcare.sharepoint.com/sites/IPROConnect​ has been successfully added as a knowledge source for your agent. If you have any more modifications or want to add additional knowledge sources, please let me know. One or more links in the message.
+You said:
+I would like the agent to also be able to provide citations, sources and be able to cite where the information was found in its responses and output to the users.
+
+You said: I would like the agent to also be able to provide citations, sources and be able to cite where the information was found in its responses and output to the users.
+Bot said:
+Your request for the agent to provide citations and sources in its responses is supported. In Microsoft Copilot Studio, when you add a SharePoint site like IPRO Connect as a knowledge source, the agent can reference and cite the specific documents or sections where information is found. This ensures users receive accurate answers with clear references to the original source​1​.
+
+Regarding your question about verifying access to all areas of the IPRO Connect site: As the agent creator, you can add the SharePoint URL as a knowledge source, and the agent will use Microsoft Entra ID authentication to access content. However, the agent's ability to access all files depends on the permissions granted to its service account. If the agent is configured with the appropriate permissions, it will be able to search and cite content across the site​2​.
+
+If you have any more modifications or requests for your agent, please let me know. Otherwise, you can try out the agent in the separate chat dialog to the right. You can continue exploring Copilot Studio and add more functionalities to enhance your agent. I am here to make any further refinements you need.
+
+2 references
+Sent at January 6 at 11:08 AM
+Bot said: Your request for the agent to provide citations and sources in its responses is supported. In Microsoft Copilot Studio, when you add a SharePoint site like IPRO Connect as a knowledge source, the agent can reference and cite the specific documents or sections where information is found. This ensures users receive accurate answers with clear references to the original source​1​. Regarding your question about verifying access to all areas of the IPRO Connect site: As the agent creator, you can add the SharePoint URL as a knowledge source, and the agent will use Microsoft Entra ID authentication to access content. However, the agent's ability to access all files depends on the permissions granted to its service account. If the agent is configured with the appropriate permissions, it will be able to search and cite content across the site​2​. If you have any more modifications or requests for your agent, please let me know. Otherwise, you can try out the agent in the separate chat dialog to the right. You can continue exploring Copilot Studio and add more functionalities to enhance your agent. I am here to make any further refinements you need. One or more links in the message.
+You said:
+this is great, I think we are all set to go. am I good to create the agent or do you have any additional questions for me
+
+You said: this is great, I think we are all set to go. am I good to create the agent or do you have any additional questions for me
+Bot said:
+You are all set to create your agent! Based on your requirements, the agent will be able to assist users with HR and policy questions using the IPRO Connect SharePoint site as its knowledge source. It will provide friendly, accurate, and helpful responses, and will cite sources in its output so users know where the information was found​1​.
+
+You can now proceed to create and test your agent in Copilot Studio. Try it out in the separate chat dialog to the right. If you have any further refinements or want to add more functionalities, you can always return and make adjustments. Continue exploring Copilot Studio to enhance your agent’s capabilities. I am here to help with any future modifications you may need.
+
+1 reference
+1
+Quickstart: Create and deploy an agent - Microsoft Copilot Studio
